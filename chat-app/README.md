@@ -53,7 +53,11 @@ chat-app/
    ```
    Enter your name when prompted, then start chatting!
 
-4. **To stop the server**
+4. **To exit a client**
+   - Type `/leavechat` in the client terminal
+   - The client will disconnect from the server
+
+5. **To stop the server**
    - Press `Ctrl+C` in the server terminal
    - All connected clients will be disconnected
 
